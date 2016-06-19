@@ -13,6 +13,7 @@ multiplexing of the temperature display digits is done in C.
 * m68k dragonball Palm-like hardware
 
 [[m68k.jpg]]
+[[vivo.jpg]]
 
 * SH3 ELSA(rip) Lancom router
 
