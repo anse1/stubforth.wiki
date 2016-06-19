@@ -1,6 +1,6 @@
 Welcome to the stubforth wiki!
 
-So far, it's mostly a gallery of hardware it's running on.
+So far, it's mostly a gallery of hardware stubforth is running on.
 
 * TI Stellaris Launchpad powering my Reprap
 
@@ -14,6 +14,6 @@ multiplexing of the temperature display digits is done in C.
 
 [[m68k.jpg]]
 
-* ELSA(rip) Lancom router
+* SH3 ELSA(rip) Lancom router
 
 [[sh3.jpg]]
