@@ -6,9 +6,9 @@ The printer firmware is 90% forth code, including interrupt handlers
 for slower things such as the ADC for temperature regulation.  The
 multiplexing of the temperature display digits is done in C.
 
-file:reprap.jpg
+[[reprap.jpg]]
 
 * stubforth on m68k dragonball Palm-like hardware
 
-file:m68k.jpg
+[[m68k.jpg]]
 
