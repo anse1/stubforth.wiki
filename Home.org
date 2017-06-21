@@ -11,14 +11,20 @@ multiplexing of the temperature display digits is done in C.
 [[reprap.jpg]]
 
 * m68k dragonball Palm-like hardware
+These were once sold for 3€ by Pollin.  Presumably, it was a failed
+dotcom product.  It's about the same hardware as a Palm, plus an
+accelerometer.
 
-[[m68k.jpg]]
-[[vivo.jpg]]
+  [[m68k.jpg]] [[vivo.jpg]]
 
 * SH3 ELSA(rip) Lancom router
 
+I really like the discreteness of this oldish (~Y2K) router board.  It
+has all the things you find in a modern ARM µC in an external package,
+including the DMA with the 100MBit ethernet via SRAM.  The bus logic
+is done with CPLDs and switches.
+
 [[sh3.jpg]]
-* TI EvalBot
 * TI MSP430 Launchpad
 Since stubforth currently supports compiling to SRAM only, using it on
 the MSP430G2553IN20 is quite limited considering the 512 bytes total.
@@ -26,3 +32,12 @@ Nevertheless it works great to bring up random peripherals with short
 programs for ad-hoc experiments.  In the example below, I used Timer A
 to generate the PWM needed for a brushless motor controller.
 [[msp430.jpg]]
+
+* TI EvalBot
+Porting to the evalbot was trivial after doing the launchpad port.  I
+have a couple of ideas for additional sensors.  The most important one
+being cliff sensors to make it desk-capable.  I'm still waiting for my
+bluetooth UART to arrive though, since playing with it while tethered
+is not too much fun.
+
+[[evalbot.jpg]]
