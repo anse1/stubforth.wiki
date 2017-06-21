@@ -18,3 +18,11 @@ multiplexing of the temperature display digits is done in C.
 * SH3 ELSA(rip) Lancom router
 
 [[sh3.jpg]]
+* TI EvalBot
+* TI MSP430 Launchpad
+Since stubforth currently supports compiling to SRAM only, using it on
+the MSP430G2553IN20 is quite limited considering the 512 bytes total.
+Nevertheless it works great to bring up random peripherals with short
+programs for ad-hoc experiments.  In the example below, I used Timer A
+to generate the PWM needed for a brushless motor controller.
+[[msp430.jpg]]
