@@ -41,3 +41,16 @@ bluetooth UART to arrive though, since playing with it while tethered
 is not too much fun.
 
 [[evalbot.jpg]]
+* STM32F4discovery
+The first ARM port of stubforth was on the STM32F4discovery.  I was a
+rather happy student back then when all the ARM vendors tried to
+outbid themselves with the cheapest eval boards…
+
+In contrast to most other ARM silicon vendors, the STM32F4 chips tend
+to have multiple rather fast PLLs, one of which I'm using in the image
+below to generate the oscillator for mixing HF to complex baseband,
+which is in turn fed to the sound card for doing SDR.  stubforth is
+mostly idle except for doing some math and configuring the PLL when it
+is told to do so.
+
+[[shack.jpg]]
